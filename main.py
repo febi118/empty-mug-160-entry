@@ -22,6 +22,7 @@
 #   "3 PM: I've been holding air since lunch. Refill me before your posture files a formal complaint."
 # Changes: dropped "It's/and", "judging" -> "files a formal complaint"
 # (funnier, more dramatic), refill ask now drives the sentence.
+# Final text is 96 characters, within the 160-character limit.
 import os
 
 TEXT = "3 PM: I've been holding air since lunch. Refill me before your posture files a formal complaint."
